@@ -1,0 +1,45 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+
+- intent: thank_you
+  examples: |
+    - thank you
+    - thanks
+
+- intent: ask_recipe
+  examples: |
+    - I have [chicken](ingredient)
+    - My ingredient is [fish](ingredient)
+    - I have [beef](ingredient)
+    - I have [tofu](ingredient)
+    - I have [potato](ingredient)
+
+- intent: provide_recipe_suggestion
+  examples: |
+    - I want to try [Fried Chicken](recipe)
+    - I would like to try [Chicken Curry](recipe)
+    - Can I try [Grilled Chicken](recipe)
+    - I want [Beef Stew](recipe)
+    - Please let me try [Grilled Beef Skewers](recipe)
+    - Is it possible for me to try [Beef Curry](recipe)
+    - Let’s go with [Grilled Salmon](recipe)
+    - Let's try [Fish Tacos](recipe)
+    - Let's do [Fried Fish](recipe)
+    - I want to choose [Tofu Stir-Fry](recipe)
+    - I want to cook [Crispy Tofu](recipe)
+    - I would prefer [Tofu Curry](recipe)
+    - I really want to try [Potato Gratin](recipe)
+    - Let's try [Mashed Potatoes](recipe)
+    - Can I have the recipe for [Roasted Potatoes](recipe)

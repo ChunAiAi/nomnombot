@@ -1,0 +1,40 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - thank_you
+  - ask_recipe
+  - provide_recipe_suggestion
+
+slots:
+  ingredient:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: ingredient
+  recipe:
+    type: text
+    mappings:
+      - type: from_text
+
+entities:
+  - ingredient
+  - recipe
+
+responses:
+  utter_greet:
+    - text: "Hi! What ingredients do you have in mind today?"
+  utter_goodbye:
+    - text: "Bye! Happy cooking, and see you soon."
+  utter_you_are_welcome:
+    - text: "You're welcome! Let me know if you need any cooking tips."
+
+actions:
+  - action_provide_recipe
+  - action_provide_cooking_method
+  - action_reset_slots
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
