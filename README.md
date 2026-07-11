@@ -111,17 +111,15 @@ nomnombot/
 
 ## Screenshots
 
-### Recipe Recommendation
+### Chatbot Interaction: Recipe Recommendation and Cooking Instructions
 
-![Recipe Recommendation](assets/conv1.png)
+![Chatbot Interaction 1](assets/conv1.png)
 
-### Cooking Instructions
+![Chatbot Interaction 2](assets/conv2.png)
 
-![Cooking Instructions](assets/conv2.png)
+### MySQL Conversation History
 
-### Conversation History Database
-
-![Database](assets/database.png)
+![MySQL Conversation History](assets/database.png)
 
 ---
 
